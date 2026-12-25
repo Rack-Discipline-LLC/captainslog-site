@@ -59,7 +59,7 @@
         <li><strong>What personal information do we process?</strong> When you visit, use, or navigate our Services, we may process personal information depending on how you interact with Rack Discipline LLC and the Services, the choices you make, and the products and features you use.</li>
         <li><strong>Do we process any sensitive personal information?</strong> We do not process sensitive personal information.</li>
         <li><strong>Do you receive any information from third parties?</strong> We do not receive any data about you from third parties. If you choose to use a feature that loads public league information (such as team schedules, rosters, and results from a league's public website), that information is loaded onto your device at your request and is used only within the app.</li>
-        <li><strong>Do you share any personal information with third parties?</strong> We do not sell your data or share it with anyone for their own purposes. <strong>Period.</strong> Where an app lets you share information with other people (for example, team or player metrics), that sharing happens through Apple's iCloud, only with the people you invite, and you can stop sharing at any time.</li>
+        <li><strong>Do you share any personal information with third parties?</strong> We do not sell your data or share it with anyone for their own purposes. <strong>Period.</strong> Where an app lets you share information with other people (for example, team or player metrics), that sharing happens through Apple's iCloud, only with the people you invite, and you can stop sharing at any time. Live scoring works differently, as described below.</li>
       </ul>
     </div>
 
@@ -74,7 +74,7 @@
           </ul>
         </li>
         <li><strong>Payment data.</strong> We do not collect payment data. We use third parties to process payment/subscriptions. Please refer to their policies for more information (e.g. the App Store or Stripe).</li>
-        <li><strong>Data stored in iCloud.</strong> Where an app offers it, your data is kept on your device and can sync across your devices using your own iCloud account (Apple's CloudKit). That data lives in your iCloud account, not on our servers, and we cannot see it. Apple's privacy policy applies to how iCloud stores and handles it.</li>
+        <li><strong>Data stored in iCloud.</strong> Where an app offers it, your data is kept on your device and can sync across your devices using your own iCloud account (Apple's CloudKit). That data lives in your iCloud account, not on our servers, and we cannot see it (live scoring, described below, is the exception). Apple's privacy policy applies to how iCloud stores and handles it.</li>
         <li><strong>Information loaded from third-party sources.</strong> Features such as the league loader fetch public league information (for example team schedules, rosters, player names and ratings, and match results) from a third party's public website when you ask. That request does not include your personal information beyond what any web request involves, such as your IP address, and what is loaded is used only within the app.</li>
         <li><strong>Feature availability.</strong> Some of our apps check a small settings file on our website to find out whether an optional feature is currently available. That request does not include your personal information beyond what any web request involves, such as your IP address.</li>
         <li><strong>Social media logins.</strong> We do not work with, or share data with, social media platforms. <strong>Period.</strong></li>
@@ -83,10 +83,17 @@
       </ul>
     </div>
     <div class="prose-block">
+      <h2>Live scoring (Scoring Util)</h2>
+      <p>If you set up or join a match, and agree to share, the app stores it in an area of Apple&rsquo;s iCloud that belongs to our app: a join code, the game, the sets with their tables and races, and whether the home or away player potted each ball. Team and player names are not uploaded; they stay on your device.</p>
+      <p>Any user with a valid join code and the application can view the match. Entering shared scores also needs an iCloud account. As the developer, we can also access and delete these records. They contain no names, although Apple records with them an anonymous iCloud identifier and the times they changed. We use this access only to run live scoring and to handle deletion requests. We do not use these records for advertising or analytics, and we do not sell or share them.</p>
+      <p>Scores you record in a match (by &lsquo;joining&rsquo; as an Observer) become part of that match. Scores you enter are kept until the owner (the Scorekeeper) deletes the match. This removes the match and all its scores from iCloud. An Observer&rsquo;s device keeps its own copy of the data until the match is removed from the device by the Observer. You can stop uploading at any time by removing the match from your device. Matches can be deleted upon request by sending us an email with the join code, at <a href="mailto:info@rackdisciplineusa.com">info@rackdisciplineusa.com</a>.</p>
+    </div>
+
+    <div class="prose-block">
       <h2>Keeping and deleting your data</h2>
       <ul>
-        <li><strong>How long it is kept.</strong> Your app data is kept until you delete it. We do not expire or delete it automatically.</li>
-        <li><strong>Deleting it.</strong> You can delete individual items in the app, or everything using Admin &rarr; Tools &rarr; Reset Data. If your data syncs with iCloud, what you delete is also removed from iCloud and your other devices once they sync. Deleting the app by itself does not remove data already stored in iCloud, so delete it in the app first, or through your device's iCloud storage settings.</li>
+        <li><strong>How long it is kept.</strong> Your app data is kept until you delete it. We do not expire or delete it automatically. Scores you record in another person&rsquo;s match are kept until its owner deletes it (see Live scoring).</li>
+        <li><strong>Deleting it.</strong> You can delete individual items in the app, or everything using Admin &rarr; Data Tools &rarr; Reset Data. If your data syncs with iCloud, what you delete is also removed from iCloud and your other devices once they sync. Reset Data also removes Scoring Util matches: those you set up are removed from iCloud, the next time your device can reach it if you are offline, and those you joined are removed from your device only. Deleting the app by itself does not remove data already stored in iCloud, so delete it in the app first, or through your device's iCloud storage settings.</li>
         <li><strong>Stopping sharing and permissions.</strong> You can stop sharing at any time, or remove all of your shares from the same Reset Data screen. You can turn off the app's access to iCloud in your device settings.</li>
         <li><strong>Emails to us.</strong> We keep them only as long as needed to help you, and will delete them if you ask us at <a href="mailto:info@rackdisciplineusa.com">info@rackdisciplineusa.com</a>.</li>
       </ul>
